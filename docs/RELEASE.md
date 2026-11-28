@@ -23,3 +23,7 @@ Der Name wurde auf Marios Wunsch während der Entwicklung von „Obstplopp“ zu
 Ausschließlich Cloudflare Workers: eigener Worker `obst-n-plopp`, Repository `marioobst/obst-n-plopp`, Branch `main`, Build `npm run check`, Deployment `npx wrangler@4.169.0 deploy`. Automatische Veröffentlichung und der öffentliche Einstieg über `https://obst.party/obst-n-plopp` werden beim Einrichten bis zur erfolgreichen Bereitstellung verfolgt. `workers_dev` und `preview_urls` sind ausgeschaltet. Der obst-party-Worker ruft das Spiel ausschließlich intern über `OBST_N_PLOPP` auf.
 
 Quellenhinweise unterscheiden die bekannte Spielidee, betrachtete GitHub-Beschreibung, eigenen Code und wiederverwendete eigene Grafiken. Es werden keine Besucher, Spielrunden oder personenbezogenen Nutzungsdaten auf GitHub dokumentiert; andere Entwickler erhalten keine automatischen Nachrichten.
+
+### Erfolgreiche erste Veröffentlichung
+
+Der Worker wurde aus dem eigenen Repository erstellt. Ein anschließender echter GitHub-Commit löste automatisch einen erfolgreichen Workers-Build aus (Version `735d78dc`). Vorschau-Builds wurden bei der Verbindung ausgeschaltet. Der öffentliche obst-party-Gateway wurde danach über Pull Request #2 aktualisiert; Cloudflare meldete den Produktions-Build als „Bereit“. https://obst.party/obst-n-plopp lieferte anschließend die Spieloberfläche mit richtigem Canonical aus. GitHub-About verweist ebenfalls auf diese öffentliche Adresse.
