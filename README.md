@@ -2,7 +2,7 @@
 
 Ein guter Winkel. Ein kleines Plopp. Ein eigenes Bubble-Shooter-Puzzle von **Mario & Aik** für Handy, Tablet und Computer.
 
-Geplante öffentliche Adresse: **https://obst.party/obst-n-plopp**. Eigenes Repository: **https://github.com/marioobst/obst-n-plopp**. Das Spiel wird ausschließlich über Cloudflare Workers veröffentlicht, intern mit der Spielhalle verbunden. Die Worker- und Versionsadressen sind nicht öffentlich erreichbar.
+Öffentliche Adresse: **https://obst.party/obst-n-plopp**. Eigenes Repository: **https://github.com/marioobst/obst-n-plopp**. Das Spiel wird ausschließlich über Cloudflare Workers veröffentlicht, intern mit der Spielhalle verbunden. Die Worker- und Versionsadressen sind nicht öffentlich erreichbar.
 
 ![OBST ’n PLOPP](assets/cover.jpg)
 
