@@ -6,6 +6,8 @@ Geplante öffentliche Adresse: **https://obst.party/obst-n-plopp**. Eigenes Repo
 
 ![OBST ’n PLOPP](assets/cover.jpg)
 
+[Desktop-Screenshot](docs/desktop.jpg) · [Handy-Screenshot](docs/mobile.jpg)
+
 ## Spielen
 
 Ziehen zum Zielen, loslassen zum Schießen. Ziehen unter den Korb bricht den Schuss ab. Drei oder mehr verbundene gleiche Früchte lösen die Gruppe auf. Früchte ohne Verbindung zur obersten Reihe fallen mit. Ziel: das Feld innerhalb des Schussbudgets leeren. Es gibt keinen Zeitdruck und alle 30 Levels stehen offen.
